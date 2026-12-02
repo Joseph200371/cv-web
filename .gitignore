@@ -1,0 +1,21 @@
+# Archivos de sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Entornos e IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs y caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+.cache/
+
+# Archivos temporales o de prueba local
+*.tmp
+*.bak
