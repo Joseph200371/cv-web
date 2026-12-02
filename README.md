@@ -47,7 +47,7 @@ cv-web/
 
 Podés ver la versión en línea del sitio desplegada en GitHub Pages:
 
-👉 [https://joseph200371.github.io/cv-web/](https://joseph200371.github.io/cv-web/)
+👉 [Ver CV WEB](https://joseph200371.github.io/cv-web/)
 
 ---
 
@@ -60,4 +60,4 @@ Podés ver la versión en línea del sitio desplegada en GitHub Pages:
 
 ## 📄 Autoría y Licencia
 
-© 2026 José Espinola. El código fuente de este sitio se distribuye bajo los términos del archivo [LICENSE](https://www.google.com/search?q=./LICENSE); los datos personales, textos de perfil y documentos asociados pertenecen a su autor.
+© 2026 José Espinola. El código fuente de este sitio se distribuye bajo los términos del archivo [LICENSE](https://github.com/Joseph200371/cv-web/blob/main/LICENSE); los datos personales, textos de perfil y documentos asociados pertenecen a su autor.
